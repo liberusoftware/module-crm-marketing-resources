@@ -2,9 +2,11 @@
 
 declare(strict_types=1);
 
-namespace App\Models;
+namespace Liberu\CRM\MarketingResources\Models;
 
-use App\Traits\IsTenantModel;
+
+use Liberu\CRM\Advertising\Models\CampaignRecipient;
+use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 

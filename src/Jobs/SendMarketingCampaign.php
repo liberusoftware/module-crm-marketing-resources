@@ -1,12 +1,12 @@
 <?php
 
-namespace App\Jobs;
+namespace Liberu\CRM\MarketingResources\Jobs;
 
-use App\Jobs\Concerns\TenantAware;
-use App\Models\MarketingCampaign;
-use App\Services\MailChimpService;
-use App\Services\TwilioService;
-use App\Services\WhatsAppBusinessService;
+use Liberu\Foundation\SchedulerQueues\Jobs\Concerns\TenantAware;
+use Liberu\CRM\MarketingResources\Models\MarketingCampaign;
+use Liberu\CRM\EmailProductivity\Services\MailChimpService;
+use Liberu\CRM\Telephony\Services\TwilioService;
+use Liberu\CRM\MobileMessaging\Services\WhatsAppBusinessService;
 use Exception;
 use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;

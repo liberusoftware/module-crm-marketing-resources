@@ -1,11 +1,11 @@
 <?php
 
-namespace App\Console\Commands;
+namespace Liberu\CRM\MarketingResources\Console\Commands;
 
-use App\Models\ConnectedAccount;
-use App\Models\SocialMediaPost;
-use App\Services\FacebookService;
-use App\Services\Zernio\ZernioTenantService;
+use Liberu\Foundation\Identity\Socialstream\Models\ConnectedAccount;
+use Liberu\CRM\MarketingResources\Models\SocialMediaPost;
+use Liberu\CRM\ChannelGateway\Services\Social\FacebookService;
+use Liberu\CRM\ChannelGateway\Services\Zernio\ZernioTenantService;
 use Exception;
 use Illuminate\Console\Command;
 

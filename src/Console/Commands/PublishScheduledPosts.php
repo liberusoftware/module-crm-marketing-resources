@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace App\Console\Commands;
+namespace Liberu\CRM\MarketingResources\Console\Commands;
 
-use App\Models\SocialMediaPost;
+use Liberu\CRM\MarketingResources\Models\SocialMediaPost;
 use Liberu\CRM\MarketingResources\Services\PostPublisher;
 use Illuminate\Console\Command;
 
